@@ -1,0 +1,24 @@
+L 27/02/2026 - 22:50:39: (map "rayish_brick-world") Mod_LoadModel: models/rvphns/pi_fern.mdl not found
+L 27/02/2026 - 22:55:44: (map "awp_rooftops") TEX_InitFromWad: couldn't open as_tundra.wad
+
+L 27/02/2026 - 22:58:46: (map "rayish_brick-world") Mod_LoadModel: models/rvphns/pi_fern.mdl not found
+L 27/02/2026 - 23:02:09: (map "c21_gurka") TEX_InitFromWad: couldn't open tex_code21.wad
+
+L 27/02/2026 - 23:04:28: (map "c21_gurka") TEX_InitFromWad: couldn't open tex_code21.wad
+
+L 28/02/2026 - 15:12:08: (map "c21_gurka") TEX_InitFromWad: couldn't open tex_code21.wad
+
+L 01/03/2026 - 11:30:45: (map "hns_floppytown") Mod_LoadModel: models/knives/v_dragon.mdl not found
+L 01/03/2026 - 11:30:49: (map "hns_floppytown") Mod_LoadModel: models/knives/v_dragon.mdl not found
+L 01/03/2026 - 17:31:56: (map "rayish_brick-world") SV_ModelIndex: SV_ModelIndex: model models/knives/v_crimson.mdl not precached
+L 01/03/2026 - 19:41:34: (map "rayish_brick-world") Mod_LoadModel: models/knife/tatoknife.mdl not found
+L 01/03/2026 - 19:41:38: (map "hns_floppytown") Mod_LoadModel: models/knife/tatoknife.mdl not found
+L 01/03/2026 - 19:41:52: (map "hns_floppytown") Mod_LoadModel: models/knife/tatoknife.mdl not found
+L 07/03/2026 - 10:09:26: (map "rayish_brick-world") SV_ModelIndex: SV_ModelIndex: model models/knife/v_blueknife.mdl not precached
+L 07/03/2026 - 10:10:05: (map "hns_floppytown") SV_ModelIndex: SV_ModelIndex: model models/knife/v_bluegoat.mdl not precached
+L 08/03/2026 - 18:11:54: (map "c21_gurka") TEX_InitFromWad: couldn't open tex_code21.wad
+
+L 18/03/2026 - 17:22:16: (map "c21_gurka") TEX_InitFromWad: couldn't open tex_code21.wad
+
+L 18/03/2026 - 17:23:15: (map "c21_gurka") TEX_InitFromWad: couldn't open tex_code21.wad
+
